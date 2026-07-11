@@ -1,0 +1,616 @@
+The following modules were not unloaded:
+  (Use "module --force purge" to unload all):
+
+  1) ncarenv/25.10
+
+The following have been reloaded with a version change:
+  1) ncarenv/25.10 => ncarenv/23.09
+
+
+Lmod is automatically replacing "intel-oneapi/2023.2.1" with "nvhpc/24.1".
+
+
+Due to MODULEPATH changes, the following have been reloaded:
+  1) cray-mpich/8.1.27
+
+
+The following have been reloaded with a version change:
+  1) cuda/12.2.1 => cuda/11.8.0
+
+RANK: 1
+RANK: 0WORLD_SIZE: 4RANK: 2
+RANK: 3
+
+WORLD_SIZE: 4
+LOCAL_RANK: 1WORLD_SIZE: 4
+WORLD_SIZE: 4
+
+LOCAL_RANK: 0
+MASTER_ADDR: 127.0.0.1LOCAL_RANK: 2
+LOCAL_RANK: 3
+
+MASTER_ADDR: 127.0.0.1
+MASTER_PORT: 29500MASTER_ADDR: 127.0.0.1
+MASTER_ADDR: 127.0.0.1
+
+MASTER_PORT: 29500
+MASTER_PORT: 29500
+MASTER_PORT: 29500
+
+[W711 14:35:48.971412037 Utils.hpp:135] Warning: Environment variable NCCL_ASYNC_ERROR_HANDLING is deprecated; use TORCH_NCCL_ASYNC_ERROR_HANDLING instead (function operator())
+[W711 14:35:48.011062050 Utils.hpp:135] Warning: Environment variable NCCL_ASYNC_ERROR_HANDLING is deprecated; use TORCH_NCCL_ASYNC_ERROR_HANDLING instead (function operator())
+[W711 14:35:48.014823997 Utils.hpp:135] Warning: Environment variable NCCL_ASYNC_ERROR_HANDLING is deprecated; use TORCH_NCCL_ASYNC_ERROR_HANDLING instead (function operator())
+[W711 14:35:48.047917635 Utils.hpp:135] Warning: Environment variable NCCL_ASYNC_ERROR_HANDLING is deprecated; use TORCH_NCCL_ASYNC_ERROR_HANDLING instead (function operator())
+Initialized process 0 of 4 using method 'env'. Device set to cuda:0Initialized process 3 of 4 using method 'env'. Device set to cuda:3
+Initialized process 2 of 4 using method 'env'. Device set to cuda:2
+Initialized process 1 of 4 using method 'env'. Device set to cuda:1
+
+Initialized process 2 of 4 using method 'env'. Device set to cuda:2Initialized process 1 of 4 using method 'env'. Device set to cuda:1Initialized process 0 of 4 using method 'env'. Device set to cuda:0
+
+
+Initialized process 3 of 4 using method 'env'. Device set to cuda:3
+Initialized process 3 of 4 using method 'env'. Device set to cuda:3Initialized process 2 of 4 using method 'env'. Device set to cuda:2
+
+Initialized process 1 of 4 using method 'env'. Device set to cuda:1Initialized process 0 of 4 using method 'env'. Device set to cuda:0
+
+Initialized process 2 of 4 using method 'env'. Device set to cuda:2Initialized process 0 of 4 using method 'env'. Device set to cuda:0Initialized process 1 of 4 using method 'env'. Device set to cuda:1
+
+
+Initialized process 3 of 4 using method 'env'. Device set to cuda:3
+Initialized process 2 of 4 using method 'env'. Device set to cuda:2
+Initialized process 0 of 4 using method 'env'. Device set to cuda:0
+Initialized process 3 of 4 using method 'env'. Device set to cuda:3
+Initialized process 1 of 4 using method 'env'. Device set to cuda:1
+Initialized process 3 of 4 using method 'env'. Device set to cuda:3Initialized process 0 of 4 using method 'env'. Device set to cuda:0
+
+Initialized process 2 of 4 using method 'env'. Device set to cuda:2
+Initialized process 1 of 4 using method 'env'. Device set to cuda:1
+Initialized process 3 of 4 using method 'env'. Device set to cuda:3
+Initialized process 2 of 4 using method 'env'. Device set to cuda:2
+Initialized process 0 of 4 using method 'env'. Device set to cuda:0
+Initialized process 1 of 4 using method 'env'. Device set to cuda:1
+Initialized process 0 of 4 using method 'env'. Device set to cuda:0Initialized process 1 of 4 using method 'env'. Device set to cuda:1
+Initialized process 2 of 4 using method 'env'. Device set to cuda:2
+Initialized process 3 of 4 using method 'env'. Device set to cuda:3
+
+Initialized process 2 of 4 using method 'env'. Device set to cuda:2
+Initialized process 1 of 4 using method 'env'. Device set to cuda:1Initialized process 0 of 4 using method 'env'. Device set to cuda:0
+Initialized process 3 of 4 using method 'env'. Device set to cuda:3
+
+2026-07-11 14:35:52,453 - root - INFO - --------------- Versions ---------------
+2026-07-11 14:35:52,480 - root - INFO - git branch: b'clean-main\n  clean-main4\n* main'
+2026-07-11 14:35:52,493 - root - INFO - git hash: b'4fa946948d73f1abb34b24698237ab8b2a3a889c'
+2026-07-11 14:35:52,493 - root - INFO - Torch: 2.5.1+cu118
+2026-07-11 14:35:52,493 - root - INFO - ----------------------------------------
+2026-07-11 14:35:52,493 - root - INFO - Training mode: physical
+2026-07-11 14:35:52,493 - root - INFO - Experiment directory: /glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/outputs_first_stage/sfno_waccmx_smoke/00
+2026-07-11 14:35:52,493 - root - INFO - ------------------ Configuration ------------------
+2026-07-11 14:35:52,493 - root - INFO - Configuration file: /glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/config/sfnonet.yaml
+2026-07-11 14:35:52,493 - root - INFO - Configuration name: sfno_waccmx_smoke
+2026-07-11 14:35:52,493 - root - INFO - wandb_group sfno_waccmx_smoke
+2026-07-11 14:35:52,493 - root - INFO - max_epochs 1
+2026-07-11 14:35:52,493 - root - INFO - batch_size 1
+2026-07-11 14:35:52,493 - root - INFO - n_train_samples_per_epoch 8
+2026-07-11 14:35:52,493 - root - INFO - n_eval_samples 8
+2026-07-11 14:35:52,493 - root - INFO - valid_autoreg_steps 0
+2026-07-11 14:35:52,493 - root - INFO - log_video 0
+2026-07-11 14:35:52,493 - root - INFO - embed_dim 384
+2026-07-11 14:35:52,493 - root - INFO - num_layers 8
+2026-07-11 14:35:52,494 - root - INFO - scale_factor 3
+2026-07-11 14:35:52,494 - root - INFO - hard_thresholding_fraction 1.0
+2026-07-11 14:35:52,494 - root - INFO - optimizer_type Adam
+2026-07-11 14:35:52,494 - root - INFO - loss absolute squared geometric l2
+2026-07-11 14:35:52,494 - root - INFO - dataset_name physical
+2026-07-11 14:35:52,494 - root - INFO - channel_names ['U_level_idx_0', 'V_level_idx_0', 'OMEGA_level_idx_0', 'T_level_idx_0', 'U_level_idx_5', 'V_level_idx_5', 'OMEGA_level_idx_5', 'T_level_idx_5', 'U_level_idx_10', 'V_level_idx_10', 'OMEGA_level_idx_10', 'T_level_idx_10', 'U_level_idx_15', 'V_level_idx_15', 'OMEGA_level_idx_15', 'T_level_idx_15', 'U_level_idx_20', 'V_level_idx_20', 'OMEGA_level_idx_20', 'T_level_idx_20', 'U_level_idx_25', 'V_level_idx_25', 'OMEGA_level_idx_25', 'T_level_idx_25', 'U_level_idx_30', 'V_level_idx_30', 'OMEGA_level_idx_30', 'T_level_idx_30', 'U_level_idx_35', 'V_level_idx_35', 'OMEGA_level_idx_35', 'T_level_idx_35', 'U_level_idx_40', 'V_level_idx_40', 'OMEGA_level_idx_40', 'T_level_idx_40', 'U_level_idx_45', 'V_level_idx_45', 'OMEGA_level_idx_45', 'T_level_idx_45', 'U_level_idx_50', 'V_level_idx_50', 'OMEGA_level_idx_50', 'T_level_idx_50', 'U_level_idx_55', 'V_level_idx_55', 'OMEGA_level_idx_55', 'T_level_idx_55', 'U_level_idx_60', 'V_level_idx_60', 'OMEGA_level_idx_60', 'T_level_idx_60', 'U_level_idx_65', 'V_level_idx_65', 'OMEGA_level_idx_65', 'T_level_idx_65', 'U_level_idx_70', 'V_level_idx_70', 'OMEGA_level_idx_70', 'T_level_idx_70', 'U_level_idx_75', 'V_level_idx_75', 'OMEGA_level_idx_75', 'T_level_idx_75', 'U_level_idx_80', 'V_level_idx_80', 'OMEGA_level_idx_80', 'T_level_idx_80', 'U_level_idx_85', 'V_level_idx_85', 'OMEGA_level_idx_85', 'T_level_idx_85', 'U_level_idx_90', 'V_level_idx_90', 'OMEGA_level_idx_90', 'T_level_idx_90', 'U_level_idx_95', 'V_level_idx_95', 'OMEGA_level_idx_95', 'T_level_idx_95', 'U_level_idx_100', 'V_level_idx_100', 'OMEGA_level_idx_100', 'T_level_idx_100', 'U_level_idx_105', 'V_level_idx_105', 'OMEGA_level_idx_105', 'T_level_idx_105', 'U_level_idx_110', 'V_level_idx_110', 'OMEGA_level_idx_110', 'T_level_idx_110', 'U_level_idx_115', 'V_level_idx_115', 'OMEGA_level_idx_115', 'T_level_idx_115', 'U_level_idx_120', 'V_level_idx_120', 'OMEGA_level_idx_120', 'T_level_idx_120', 'U_level_idx_125', 'V_level_idx_125', 'OMEGA_level_idx_125', 'T_level_idx_125', 'U_level_idx_130', 'V_level_idx_130', 'OMEGA_level_idx_130', 'T_level_idx_130', 'U_level_idx_135', 'V_level_idx_135', 'OMEGA_level_idx_135', 'T_level_idx_135', 'U_level_idx_140', 'V_level_idx_140', 'OMEGA_level_idx_140', 'T_level_idx_140']
+2026-07-11 14:35:52,494 - root - INFO - comparison_channels ['U_level_idx_30', 'V_level_idx_30', 'OMEGA_level_idx_30', 'T_level_idx_30']
+2026-07-11 14:35:52,494 - root - INFO - base_dir /glade/derecho/scratch/jiahuih/Data_Process/processed_data
+2026-07-11 14:35:52,494 - root - INFO - metadata_json_path /glade/derecho/scratch/jiahuih/Data_Process/processed_data/physical/data.json
+2026-07-11 14:35:52,494 - root - INFO - train_data_path /glade/derecho/scratch/jiahuih/Data_Process/processed_data/physical/train
+2026-07-11 14:35:52,494 - root - INFO - valid_data_path /glade/derecho/scratch/jiahuih/Data_Process/processed_data/physical/test
+2026-07-11 14:35:52,494 - root - INFO - train_tracer_data_path /glade/derecho/scratch/jiahuih/Data_Process/processed_data/tracer/train
+2026-07-11 14:35:52,494 - root - INFO - valid_tracer_data_path /glade/derecho/scratch/jiahuih/Data_Process/processed_data/tracer/test
+2026-07-11 14:35:52,495 - root - INFO - exp_dir /glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/outputs_first_stage
+2026-07-11 14:35:52,495 - root - INFO - n_years 10
+2026-07-11 14:35:52,495 - root - INFO - img_shape_x 288
+2026-07-11 14:35:52,495 - root - INFO - img_shape_y 192
+2026-07-11 14:35:52,495 - root - INFO - min_path /glade/derecho/scratch/jiahuih/Data_Process/processed_data/physical/stats/mins.npy
+2026-07-11 14:35:52,495 - root - INFO - max_path /glade/derecho/scratch/jiahuih/Data_Process/processed_data/physical/stats/maxs.npy
+2026-07-11 14:35:52,495 - root - INFO - time_means_path /glade/derecho/scratch/jiahuih/Data_Process/processed_data/physical/stats/time_means.npy
+2026-07-11 14:35:52,495 - root - INFO - global_means_path /glade/derecho/scratch/jiahuih/Data_Process/processed_data/physical/stats/global_means.npy
+2026-07-11 14:35:52,495 - root - INFO - global_stds_path /glade/derecho/scratch/jiahuih/Data_Process/processed_data/physical/stats/global_stds.npy
+2026-07-11 14:35:52,495 - root - INFO - time_diff_means_path /glade/derecho/scratch/jiahuih/Data_Process/processed_data/physical/stats/time_diff_means.npy
+2026-07-11 14:35:52,495 - root - INFO - time_diff_stds_path /glade/derecho/scratch/jiahuih/Data_Process/processed_data/physical/stats/time_diff_stds.npy
+2026-07-11 14:35:52,495 - root - INFO - nettype SFNO
+2026-07-11 14:35:52,495 - root - INFO - model_grid_type equiangular
+2026-07-11 14:35:52,495 - root - INFO - sht_grid_type legendre-gauss
+2026-07-11 14:35:52,495 - root - INFO - filter_type linear
+2026-07-11 14:35:52,495 - root - INFO - complex_activation real
+2026-07-11 14:35:52,495 - root - INFO - normalization_layer none
+2026-07-11 14:35:52,495 - root - INFO - use_mlp True
+2026-07-11 14:35:52,495 - root - INFO - mlp_mode serial
+2026-07-11 14:35:52,495 - root - INFO - mlp_ratio 2
+2026-07-11 14:35:52,495 - root - INFO - separable False
+2026-07-11 14:35:52,495 - root - INFO - operator_type dhconv
+2026-07-11 14:35:52,495 - root - INFO - activation_function gelu
+2026-07-11 14:35:52,495 - root - INFO - pos_embed none
+2026-07-11 14:35:52,495 - root - INFO - channel_weights auto
+2026-07-11 14:35:52,495 - root - INFO - lr 0.00025
+2026-07-11 14:35:52,496 - root - INFO - weight_decay 0.0
+2026-07-11 14:35:52,496 - root - INFO - scheduler ReduceLROnPlateau
+2026-07-11 14:35:52,496 - root - INFO - scheduler_T_max 70
+2026-07-11 14:35:52,496 - root - INFO - scheduler_factor 0.1
+2026-07-11 14:35:52,496 - root - INFO - scheduler_patience 400
+2026-07-11 14:35:52,496 - root - INFO - scheduler_min_lr 1e-07
+2026-07-11 14:35:52,496 - root - INFO - scheduler_step_size 100
+2026-07-11 14:35:52,496 - root - INFO - scheduler_gamma 0.5
+2026-07-11 14:35:52,496 - root - INFO - lr_warmup_steps 0
+2026-07-11 14:35:52,496 - root - INFO - verbose False
+2026-07-11 14:35:52,496 - root - INFO - wireup_info mpi
+2026-07-11 14:35:52,496 - root - INFO - wireup_store tcp
+2026-07-11 14:35:52,496 - root - INFO - num_data_workers 2
+2026-07-11 14:35:52,496 - root - INFO - num_visualization_workers 2
+2026-07-11 14:35:52,496 - root - INFO - dt 1
+2026-07-11 14:35:52,496 - root - INFO - n_history 2
+2026-07-11 14:35:52,496 - root - INFO - prediction_type iterative
+2026-07-11 14:35:52,496 - root - INFO - prediction_length 35
+2026-07-11 14:35:52,496 - root - INFO - n_initial_conditions 5
+2026-07-11 14:35:52,496 - root - INFO - ics_type specify_number
+2026-07-11 14:35:52,496 - root - INFO - save_raw_forecasts True
+2026-07-11 14:35:52,496 - root - INFO - save_channel False
+2026-07-11 14:35:52,496 - root - INFO - masked_acc False
+2026-07-11 14:35:52,496 - root - INFO - maskpath None
+2026-07-11 14:35:52,496 - root - INFO - perturb False
+2026-07-11 14:35:52,496 - root - INFO - add_noise False
+2026-07-11 14:35:52,497 - root - INFO - noise_std 0.0
+2026-07-11 14:35:52,497 - root - INFO - target default
+2026-07-11 14:35:52,497 - root - INFO - normalize_residual False
+2026-07-11 14:35:52,497 - root - INFO - normalization zscore
+2026-07-11 14:35:52,497 - root - INFO - add_grid True
+2026-07-11 14:35:52,497 - root - INFO - gridtype sinusoidal
+2026-07-11 14:35:52,497 - root - INFO - grid_num_frequencies 16
+2026-07-11 14:35:52,497 - root - INFO - roll False
+2026-07-11 14:35:52,497 - root - INFO - add_zenith True
+2026-07-11 14:35:52,497 - root - INFO - add_orography True
+2026-07-11 14:35:52,497 - root - INFO - orography_path /glade/derecho/scratch/jiahuih/Data_Process/processed_data/physical/invariants/orography.nc
+2026-07-11 14:35:52,497 - root - INFO - add_landmask True
+2026-07-11 14:35:52,497 - root - INFO - landmask_path /glade/derecho/scratch/jiahuih/Data_Process/processed_data/physical/invariants/landsurf.nc
+2026-07-11 14:35:52,497 - root - INFO - add_f107 False
+2026-07-11 14:35:52,497 - root - INFO - add_ap False
+2026-07-11 14:35:52,497 - root - INFO - add_kp False
+2026-07-11 14:35:52,497 - root - INFO - space_weather_train_path /glade/derecho/scratch/jiahuih/Data/whole/train/
+2026-07-11 14:35:52,497 - root - INFO - space_weather_valid_path /glade/derecho/scratch/jiahuih/Data/whole/test/
+2026-07-11 14:35:52,497 - root - INFO - space_weather_inf_path /glade/derecho/scratch/jiahuih/Data/whole/out_of_sample/
+2026-07-11 14:35:52,497 - root - INFO - space_weather_means_path /glade/derecho/scratch/jiahuih/Data/whole/stats/global_means.npy
+2026-07-11 14:35:52,497 - root - INFO - space_weather_stds_path /glade/derecho/scratch/jiahuih/Data/whole/stats/global_stds.npy
+2026-07-11 14:35:52,497 - root - INFO - finetune False
+2026-07-11 14:35:52,497 - root - INFO - tracer_finetune False
+2026-07-11 14:35:52,497 - root - INFO - predict_delta False
+2026-07-11 14:35:52,497 - root - INFO - resuming False
+2026-07-11 14:35:52,497 - root - INFO - log_to_screen True
+2026-07-11 14:35:52,498 - root - INFO - log_to_wandb False
+2026-07-11 14:35:52,498 - root - INFO - save_checkpoint legacy
+2026-07-11 14:35:52,498 - root - INFO - optimizer_beta1 0.9
+2026-07-11 14:35:52,498 - root - INFO - optimizer_beta2 0.95
+2026-07-11 14:35:52,498 - root - INFO - optimizer_max_grad_norm 32
+2026-07-11 14:35:52,498 - root - INFO - crop_size_x None
+2026-07-11 14:35:52,498 - root - INFO - crop_size_y None
+2026-07-11 14:35:52,498 - root - INFO - inf_data_path /glade/derecho/scratch/jiahuih/Data_Process/processed_data/physical/out_of_sample
+2026-07-11 14:35:52,498 - root - INFO - tracer_inf_data_path /glade/derecho/scratch/jiahuih/Data_Process/processed_data/tracer/out_of_sample
+2026-07-11 14:35:52,498 - root - INFO - wandb_name None
+2026-07-11 14:35:52,498 - root - INFO - wandb_project sfno architecture validation
+2026-07-11 14:35:52,498 - root - INFO - wandb_entity sfno-large-model-training
+2026-07-11 14:35:52,498 - root - INFO - training_mode physical
+2026-07-11 14:35:52,498 - root - INFO - epsilon_factor 0
+2026-07-11 14:35:52,498 - root - INFO - fin_parallel_size 1
+2026-07-11 14:35:52,498 - root - INFO - fout_parallel_size 1
+2026-07-11 14:35:52,498 - root - INFO - h_parallel_size 1
+2026-07-11 14:35:52,498 - root - INFO - w_parallel_size 1
+2026-07-11 14:35:52,498 - root - INFO - model_parallel_sizes [1, 1, 1, 1]
+2026-07-11 14:35:52,498 - root - INFO - model_parallel_names ['h', 'w', 'fin', 'fout']
+2026-07-11 14:35:52,498 - root - INFO - parameters_reduction_buffer_count 1
+2026-07-11 14:35:52,498 - root - INFO - load_checkpoint legacy
+2026-07-11 14:35:52,498 - root - INFO - amp_mode none
+2026-07-11 14:35:52,498 - root - INFO - jit_mode none
+2026-07-11 14:35:52,498 - root - INFO - cuda_graph_mode none
+2026-07-11 14:35:52,498 - root - INFO - skip_validation False
+2026-07-11 14:35:52,498 - root - INFO - enable_odirect False
+2026-07-11 14:35:52,499 - root - INFO - checkpointing 0
+2026-07-11 14:35:52,499 - root - INFO - enable_synthetic_data False
+2026-07-11 14:35:52,499 - root - INFO - split_data_channels False
+2026-07-11 14:35:52,499 - root - INFO - print_timings_frequency 50
+2026-07-11 14:35:52,499 - root - INFO - multistep_count 1
+2026-07-11 14:35:52,499 - root - INFO - n_future 0
+2026-07-11 14:35:52,499 - root - INFO - enable_benchy False
+2026-07-11 14:35:52,499 - root - INFO - disable_ddp False
+2026-07-11 14:35:52,499 - root - INFO - enable_grad_anomaly_detection False
+2026-07-11 14:35:52,499 - root - INFO - pretrained_checkpoint_path None
+2026-07-11 14:35:52,499 - root - INFO - world_size 4
+2026-07-11 14:35:52,499 - root - INFO - global_batch_size 4
+2026-07-11 14:35:52,499 - root - INFO - experiment_dir /glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/outputs_first_stage/sfno_waccmx_smoke/00
+2026-07-11 14:35:52,499 - root - INFO - checkpoint_path /glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/outputs_first_stage/sfno_waccmx_smoke/00/training_checkpoints/ckpt_mp{mp_rank}.tar
+2026-07-11 14:35:52,499 - root - INFO - best_checkpoint_path /glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/outputs_first_stage/sfno_waccmx_smoke/00/training_checkpoints/best_ckpt_mp{mp_rank}.tar
+2026-07-11 14:35:52,499 - root - INFO - wandb_dir /glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/outputs_first_stage/sfno_waccmx_smoke/00
+2026-07-11 14:35:52,499 - root - INFO - _yaml_filename /glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/config/sfnonet.yaml
+2026-07-11 14:35:52,499 - root - INFO - _config_name sfno_waccmx_smoke
+2026-07-11 14:35:52,499 - root - INFO - ---------------------------------------------------
+2026-07-11 14:35:52,564 - root - INFO - Using channel names: ['U_level_idx_0', 'V_level_idx_0', 'OMEGA_level_idx_0', 'T_level_idx_0', 'U_level_idx_5', 'V_level_idx_5', 'OMEGA_level_idx_5', 'T_level_idx_5', 'U_level_idx_10', 'V_level_idx_10', 'OMEGA_level_idx_10', 'T_level_idx_10', 'U_level_idx_15', 'V_level_idx_15', 'OMEGA_level_idx_15', 'T_level_idx_15', 'U_level_idx_20', 'V_level_idx_20', 'OMEGA_level_idx_20', 'T_level_idx_20', 'U_level_idx_25', 'V_level_idx_25', 'OMEGA_level_idx_25', 'T_level_idx_25', 'U_level_idx_30', 'V_level_idx_30', 'OMEGA_level_idx_30', 'T_level_idx_30', 'U_level_idx_35', 'V_level_idx_35', 'OMEGA_level_idx_35', 'T_level_idx_35', 'U_level_idx_40', 'V_level_idx_40', 'OMEGA_level_idx_40', 'T_level_idx_40', 'U_level_idx_45', 'V_level_idx_45', 'OMEGA_level_idx_45', 'T_level_idx_45', 'U_level_idx_50', 'V_level_idx_50', 'OMEGA_level_idx_50', 'T_level_idx_50', 'U_level_idx_55', 'V_level_idx_55', 'OMEGA_level_idx_55', 'T_level_idx_55', 'U_level_idx_60', 'V_level_idx_60', 'OMEGA_level_idx_60', 'T_level_idx_60', 'U_level_idx_65', 'V_level_idx_65', 'OMEGA_level_idx_65', 'T_level_idx_65', 'U_level_idx_70', 'V_level_idx_70', 'OMEGA_level_idx_70', 'T_level_idx_70', 'U_level_idx_75', 'V_level_idx_75', 'OMEGA_level_idx_75', 'T_level_idx_75', 'U_level_idx_80', 'V_level_idx_80', 'OMEGA_level_idx_80', 'T_level_idx_80', 'U_level_idx_85', 'V_level_idx_85', 'OMEGA_level_idx_85', 'T_level_idx_85', 'U_level_idx_90', 'V_level_idx_90', 'OMEGA_level_idx_90', 'T_level_idx_90', 'U_level_idx_95', 'V_level_idx_95', 'OMEGA_level_idx_95', 'T_level_idx_95', 'U_level_idx_100', 'V_level_idx_100', 'OMEGA_level_idx_100', 'T_level_idx_100', 'U_level_idx_105', 'V_level_idx_105', 'OMEGA_level_idx_105', 'T_level_idx_105', 'U_level_idx_110', 'V_level_idx_110', 'OMEGA_level_idx_110', 'T_level_idx_110', 'U_level_idx_115', 'V_level_idx_115', 'OMEGA_level_idx_115', 'T_level_idx_115', 'U_level_idx_120', 'V_level_idx_120', 'OMEGA_level_idx_120', 'T_level_idx_120', 'U_level_idx_125', 'V_level_idx_125', 'OMEGA_level_idx_125', 'T_level_idx_125', 'U_level_idx_130', 'V_level_idx_130', 'OMEGA_level_idx_130', 'T_level_idx_130', 'U_level_idx_135', 'V_level_idx_135', 'OMEGA_level_idx_135', 'T_level_idx_135', 'U_level_idx_140', 'V_level_idx_140', 'OMEGA_level_idx_140', 'T_level_idx_140']
+2026-07-11 14:35:52,564 - root - INFO - initializing data loader
+the data num shards is 4
+the data num shards is 4
+the data num shards is 4
+the data num shards is 4
+2026-07-11 14:36:10,142 - root - INFO - Getting file stats from /glade/derecho/scratch/jiahuih/Data_Process/processed_data/physical/train/2003.h5
+2026-07-11 14:36:10,176 - root - INFO - Found time dataset with 2920 entries.
+2026-07-11 14:36:10,312 - root - INFO - Average number of samples per year: 2921.8
+2026-07-11 14:36:10,312 - root - INFO - Found data at path ['/glade/derecho/scratch/jiahuih/Data_Process/processed_data/physical/train']. Number of examples: 26296. Full image Shape: 192 x 288 x 116. Read Shape: 192 x 288 x 116
+2026-07-11 14:36:10,312 - root - INFO - Using 26296 from the total number of available samples with 8 samples per epoch (corresponds to 2 steps for 4 shards with local batch size 1)
+2026-07-11 14:36:10,312 - root - INFO - Delta t: 3 hours
+2026-07-11 14:36:10,312 - root - INFO - Including 9 hours of past history in training at a frequency of 3 hours
+2026-07-11 14:36:10,312 - root - INFO - Including 3 hours of future targets in training at a frequency of 3 hours
+the data num shards is 4
+the data num shards is 4
+the data num shards is 4the data num shards is 4
+
+2026-07-11 14:36:26,320 - root - INFO - Getting file stats from /glade/derecho/scratch/jiahuih/Data_Process/processed_data/physical/test/2012.h5
+2026-07-11 14:36:26,357 - root - INFO - Found time dataset with 2928 entries.
+2026-07-11 14:36:26,379 - root - INFO - Average number of samples per year: 4.0
+2026-07-11 14:36:26,379 - root - INFO - Found data at path ['/glade/derecho/scratch/jiahuih/Data_Process/processed_data/physical/test']. Number of examples: 5848. Full image Shape: 192 x 288 x 116. Read Shape: 192 x 288 x 116
+2026-07-11 14:36:26,379 - root - INFO - Using 8 from the total number of available samples with 8 samples per epoch (corresponds to 2 steps for 4 shards with local batch size 1)
+2026-07-11 14:36:26,379 - root - INFO - Delta t: 3 hours
+2026-07-11 14:36:26,379 - root - INFO - Including 9 hours of past history in training at a frequency of 3 hours
+2026-07-11 14:36:26,380 - root - INFO - Including 3 hours of future targets in training at a frequency of 3 hours
+2026-07-11 14:36:35,161 - root - INFO - data loader initialized
+/glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/makani/mpu/layers.py:173: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  @custom_fwd
+/glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/makani/mpu/layers.py:173: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  @custom_fwd
+/glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/makani/mpu/layers.py:173: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  @custom_fwd
+/glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/makani/mpu/layers.py:195: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  @custom_bwd
+/glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/makani/mpu/layers.py:173: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  @custom_fwd
+/glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/makani/mpu/layers.py:195: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  @custom_bwd
+/glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/makani/mpu/layers.py:195: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  @custom_bwd
+/glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/makani/mpu/layers.py:195: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  @custom_bwd
+2026-07-11 14:37:03,327 - root - INFO - Auxiliary channel names: ['xzen', 'xgrlat', 'xgrlon', 'xoro', 'xlsml', 'xlsms']
+2026-07-11 14:37:03,335 - root - INFO - 
+SingleStepWrapper(
+  (preprocessor): Preprocessor2D()
+  (model): SphericalFourierNeuralOperatorNet(
+    (trans_down): RealSHT(
+      nlat=192, nlon=288,
+       lmax=64, mmax=49,
+       grid=equiangular, csphase=True
+    )
+    (itrans_up): InverseRealSHT(
+      nlat=192, nlon=288,
+       lmax=64, mmax=49,
+       grid=equiangular, csphase=True
+    )
+    (trans): RealSHT(
+      nlat=64, nlon=96,
+       lmax=64, mmax=49,
+       grid=legendre-gauss, csphase=True
+    )
+    (itrans): InverseRealSHT(
+      nlat=64, nlon=96,
+       lmax=64, mmax=49,
+       grid=legendre-gauss, csphase=True
+    )
+    (encoder): EncoderDecoder(
+      (fwd): Sequential(
+        (0): Conv2d(386, 384, kernel_size=(1, 1), stride=(1, 1))
+        (1): GELU(approximate='none')
+        (2): Conv2d(384, 384, kernel_size=(1, 1), stride=(1, 1), bias=False)
+      )
+    )
+    (pos_drop): Identity()
+    (blocks): ModuleList(
+      (0): FourierNeuralOperatorBlock(
+        (norm0): Identity()
+        (filter): SpectralFilterLayer(
+          (filter): SpectralConv(
+            (forward_transform): RealSHT(
+              nlat=192, nlon=288,
+               lmax=64, mmax=49,
+               grid=equiangular, csphase=True
+            )
+            (inverse_transform): InverseRealSHT(
+              nlat=64, nlon=96,
+               lmax=64, mmax=49,
+               grid=legendre-gauss, csphase=True
+            )
+          )
+        )
+        (act_layer0): GELU(approximate='none')
+        (norm1): Identity()
+        (outer_skip): Conv2d(384, 384, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (mlp): MLP(
+          (fwd): Sequential(
+            (0): Conv2d(384, 768, kernel_size=(1, 1), stride=(1, 1))
+            (1): GELU(approximate='none')
+            (2): Identity()
+            (3): Conv2d(768, 384, kernel_size=(1, 1), stride=(1, 1))
+            (4): Identity()
+          )
+        )
+        (drop_path): Identity()
+      )
+      (1-6): 6 x FourierNeuralOperatorBlock(
+        (norm0): Identity()
+        (filter): SpectralFilterLayer(
+          (filter): SpectralConv(
+            (forward_transform): RealSHT(
+              nlat=64, nlon=96,
+               lmax=64, mmax=49,
+               grid=legendre-gauss, csphase=True
+            )
+            (inverse_transform): InverseRealSHT(
+              nlat=64, nlon=96,
+               lmax=64, mmax=49,
+               grid=legendre-gauss, csphase=True
+            )
+          )
+        )
+        (act_layer0): GELU(approximate='none')
+        (norm1): Identity()
+        (outer_skip): Conv2d(384, 384, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (mlp): MLP(
+          (fwd): Sequential(
+            (0): Conv2d(384, 768, kernel_size=(1, 1), stride=(1, 1))
+            (1): GELU(approximate='none')
+            (2): Identity()
+            (3): Conv2d(768, 384, kernel_size=(1, 1), stride=(1, 1))
+            (4): Identity()
+          )
+        )
+        (drop_path): Identity()
+      )
+      (7): FourierNeuralOperatorBlock(
+        (norm0): Identity()
+        (filter): SpectralFilterLayer(
+          (filter): SpectralConv(
+            (forward_transform): RealSHT(
+              nlat=64, nlon=96,
+               lmax=64, mmax=49,
+               grid=legendre-gauss, csphase=True
+            )
+            (inverse_transform): InverseRealSHT(
+              nlat=192, nlon=288,
+               lmax=64, mmax=49,
+               grid=equiangular, csphase=True
+            )
+          )
+        )
+        (act_layer0): GELU(approximate='none')
+        (norm1): Identity()
+        (outer_skip): Conv2d(384, 384, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (mlp): MLP(
+          (fwd): Sequential(
+            (0): Conv2d(384, 768, kernel_size=(1, 1), stride=(1, 1))
+            (1): GELU(approximate='none')
+            (2): Identity()
+            (3): Conv2d(768, 384, kernel_size=(1, 1), stride=(1, 1))
+            (4): Identity()
+          )
+        )
+        (drop_path): Identity()
+      )
+    )
+    (decoder): EncoderDecoder(
+      (fwd): Sequential(
+        (0): Conv2d(384, 384, kernel_size=(1, 1), stride=(1, 1))
+        (1): GELU(approximate='none')
+        (2): Conv2d(384, 116, kernel_size=(1, 1), stride=(1, 1), bias=False)
+      )
+    )
+    (residual_transform): Conv2d(386, 116, kernel_size=(1, 1), stride=(1, 1), bias=False)
+  )
+)
+2026-07-11 14:37:13,824 - root - INFO - using Adam
+/glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/makani/utils/trainer.py:520: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  self.gscaler = amp.GradScaler(enabled=(self.amp_dtype == torch.float16))
+/glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/makani/utils/trainer.py:520: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  self.gscaler = amp.GradScaler(enabled=(self.amp_dtype == torch.float16))
+/glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/makani/utils/trainer.py:520: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  self.gscaler = amp.GradScaler(enabled=(self.amp_dtype == torch.float16))
+/glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/makani/utils/trainer.py:520: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  self.gscaler = amp.GradScaler(enabled=(self.amp_dtype == torch.float16))
+Setting up DDP communication hooks
+Setting up DDP communication hooks
+Setting up DDP communication hooks
+Setting up DDP communication hooks
+[rank0]:[W711 14:37:13.426558587 Utils.hpp:110] Warning: Environment variable NCCL_ASYNC_ERROR_HANDLING is deprecated; use TORCH_NCCL_ASYNC_ERROR_HANDLING instead (function operator())
+[rank1]:[W711 14:37:13.426565079 Utils.hpp:110] Warning: Environment variable NCCL_ASYNC_ERROR_HANDLING is deprecated; use TORCH_NCCL_ASYNC_ERROR_HANDLING instead (function operator())
+[rank2]:[W711 14:37:13.426569067 Utils.hpp:110] Warning: Environment variable NCCL_ASYNC_ERROR_HANDLING is deprecated; use TORCH_NCCL_ASYNC_ERROR_HANDLING instead (function operator())
+[rank3]:[W711 14:37:13.426680102 Utils.hpp:110] Warning: Environment variable NCCL_ASYNC_ERROR_HANDLING is deprecated; use TORCH_NCCL_ASYNC_ERROR_HANDLING instead (function operator())
+Setting up custom communication hooks
+Setting up custom communication hooks
+Setting up custom communication hooks
+Setting up custom communication hooks
+The resuming signal is False
+The path is /glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/outputs_first_stage/sfno_waccmx_smoke/00/training_checkpoints/ckpt_mp{mp_rank}.tar
+The resuming signal is False
+The path is /glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/outputs_first_stage/sfno_waccmx_smoke/00/training_checkpoints/ckpt_mp{mp_rank}.tar
+The resuming signal is False
+The path is /glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/outputs_first_stage/sfno_waccmx_smoke/00/training_checkpoints/ckpt_mp{mp_rank}.tar
+The resuming signal is False
+The path is /glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/outputs_first_stage/sfno_waccmx_smoke/00/training_checkpoints/ckpt_mp{mp_rank}.tar
+2026-07-11 14:37:14,012 - root - INFO - Number of trainable model parameters: 81938152
+2026-07-11 14:37:14,013 - root - INFO - Scaffolding memory high watermark: 14.87823486328125 GB (1.4058165550231934 GB for pytorch)
+2026-07-11 14:37:14,013 - root - INFO - Starting Training Loop...
+Training progress  :   0%|          | 0/2 [00:00<?, ?it/s]/glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/makani/utils/trainer.py:791: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(enabled=self.amp_enabled, dtype=self.amp_dtype):
+/glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/makani/utils/trainer.py:791: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(enabled=self.amp_enabled, dtype=self.amp_dtype):
+/glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/makani/utils/trainer.py:791: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(enabled=self.amp_enabled, dtype=self.amp_dtype):
+/glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/makani/utils/trainer.py:791: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(enabled=self.amp_enabled, dtype=self.amp_dtype):
+/glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/makani/models/common/spectral_convolution.py:130: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(enabled=False):
+/glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/makani/models/common/spectral_convolution.py:130: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(enabled=False):
+/glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/makani/models/common/spectral_convolution.py:130: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(enabled=False):
+/glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/makani/models/common/spectral_convolution.py:130: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(enabled=False):
+/glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/makani/models/common/spectral_convolution.py:145: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(enabled=False):
+/glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/makani/models/common/spectral_convolution.py:145: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(enabled=False):
+/glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/makani/models/common/spectral_convolution.py:145: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(enabled=False):
+/glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/makani/models/common/spectral_convolution.py:145: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(enabled=False):
+Training progress  :  50%|█████     | 1/2 [00:05<00:05,  5.51s/it]Training progress  : 100%|██████████| 2/2 [00:05<00:00,  2.52s/it]Training progress  : 3it [00:06,  1.58s/it]                       Training progress  : 3it [00:06,  2.24s/it]
+/glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/makani/utils/trainer.py:870: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(enabled=self.amp_enabled, dtype=self.amp_dtype):
+Validation progress:   0%|          | 0/2 [00:00<?, ?it/s]/glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/makani/utils/trainer.py:870: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(enabled=self.amp_enabled, dtype=self.amp_dtype):
+/glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/makani/utils/trainer.py:870: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(enabled=self.amp_enabled, dtype=self.amp_dtype):
+/glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/makani/utils/trainer.py:870: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(enabled=self.amp_enabled, dtype=self.amp_dtype):
+Validation progress:  50%|█████     | 1/2 [00:24<00:24, 24.24s/it]/glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/makani/utils/trainer.py:870: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(enabled=self.amp_enabled, dtype=self.amp_dtype):
+/glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/makani/models/common/spectral_convolution.py:130: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(enabled=False):
+/glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/makani/models/common/spectral_convolution.py:145: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(enabled=False):
+Validation progress: 100%|██████████| 2/2 [00:24<00:00, 10.15s/it]Validation progress: 100%|██████████| 2/2 [00:24<00:00, 12.32s/it]
+/glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/makani/utils/trainer.py:870: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(enabled=self.amp_enabled, dtype=self.amp_dtype):
+/glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/makani/models/common/spectral_convolution.py:130: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(enabled=False):
+/glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/makani/models/common/spectral_convolution.py:145: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(enabled=False):
+/glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/makani/utils/trainer.py:870: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(enabled=self.amp_enabled, dtype=self.amp_dtype):
+/glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/makani/models/common/spectral_convolution.py:130: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(enabled=False):
+/glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/makani/models/common/spectral_convolution.py:145: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(enabled=False):
+/glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/makani/utils/trainer.py:870: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(enabled=self.amp_enabled, dtype=self.amp_dtype):
+/glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/makani/models/common/spectral_convolution.py:130: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(enabled=False):
+/glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/makani/models/common/spectral_convolution.py:145: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(enabled=False):
+Rank: 3, Save Checkpoint Mode: legacyRank: 1, Save Checkpoint Mode: legacyRank: 2, Save Checkpoint Mode: legacyRank: 0, Save Checkpoint Mode: legacy
+
+
+
+Checkpoint Path: /glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/outputs_first_stage/sfno_waccmx_smoke/00/training_checkpoints/ckpt_mp{mp_rank}.tarCheckpoint Path: /glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/outputs_first_stage/sfno_waccmx_smoke/00/training_checkpoints/ckpt_mp{mp_rank}.tarCheckpoint Path: /glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/outputs_first_stage/sfno_waccmx_smoke/00/training_checkpoints/ckpt_mp{mp_rank}.tarCheckpoint Path: /glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/outputs_first_stage/sfno_waccmx_smoke/00/training_checkpoints/ckpt_mp{mp_rank}.tar
+
+
+
+2026-07-11 14:37:49,733 - root - INFO - Writing checkpoint to /glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/outputs_first_stage/sfno_waccmx_smoke/00/training_checkpoints/ckpt_mp{mp_rank}.tar (legacy format)
+the corresponding rank is 0
+2026-07-11 14:37:51,893 - root - INFO - Save checkpoint (legacy): 2.16 sec (2.5331974029541016e-07) GB
+2026-07-11 14:37:51,895 - root - INFO - Writing checkpoint to /glade/campaign/univ/uerf0005/modulus-makani/makani_extracted/outputs_first_stage/sfno_waccmx_smoke/00/training_checkpoints/best_ckpt_mp{mp_rank}.tar (legacy format)
+the corresponding rank is 0
+2026-07-11 14:37:54,925 - root - INFO - Save checkpoint (legacy): 3.03 sec (2.5331974029541016e-07) GB
+2026-07-11 14:37:54,926 - root - INFO - --------------------------------------------------
+2026-07-11 14:37:54,926 - root - INFO - Epoch 1 summary:
+2026-07-11 14:37:54,926 - root - INFO - Performance Parameters:
+2026-07-11 14:37:54,926 - root - INFO -     training steps: 3
+2026-07-11 14:37:54,926 - root - INFO -     validation steps: 2
+2026-07-11 14:37:54,927 - root - INFO -     memory footprint [GB]: 15.93
+2026-07-11 14:37:54,927 - root - INFO -     epoch time [s]: 40.91
+2026-07-11 14:37:54,927 - root - INFO -     training time [s]: 7.79
+2026-07-11 14:37:54,927 - root - INFO -     validation time [s]: 27.91
+2026-07-11 14:37:54,927 - root - INFO -     visualization time [s]: 0.00
+2026-07-11 14:37:54,927 - root - INFO -     training step time [ms]: 2595.42
+2026-07-11 14:37:54,927 - root - INFO -     minimal IO rate [GB/s]: 0.15
+2026-07-11 14:37:54,927 - root - INFO - Metrics:
+2026-07-11 14:37:54,927 - root - INFO -     training loss:   1.5820046663284302
+2026-07-11 14:37:54,927 - root - INFO -     validation loss: 1.5772974491119385
+2026-07-11 14:37:54,927 - root - INFO -     validation L1:   0.9436505436897278
+2026-07-11 14:37:54,927 - root - INFO - --------------------------------------------------
+2026-07-11 14:37:54,927 - root - INFO - Total training time is 40.91 sec
+RANK: 2
+WORLD_SIZE: 4
+LOCAL_RANK: 2
+MASTER_ADDR: 127.0.0.1
+MASTER_PORT: 29500
+RANK: 2
+WORLD_SIZE: 4
+LOCAL_RANK: 2
+MASTER_ADDR: 127.0.0.1
+MASTER_PORT: 29500
+RANK: 1
+WORLD_SIZE: 4
+LOCAL_RANK: 1
+MASTER_ADDR: 127.0.0.1
+MASTER_PORT: 29500
+RANK: 1
+WORLD_SIZE: 4
+LOCAL_RANK: 1
+MASTER_ADDR: 127.0.0.1
+MASTER_PORT: 29500
+RANK: 3
+WORLD_SIZE: 4
+LOCAL_RANK: 3
+MASTER_ADDR: 127.0.0.1
+MASTER_PORT: 29500
+RANK: 3
+WORLD_SIZE: 4
+LOCAL_RANK: 3
+MASTER_ADDR: 127.0.0.1
+MASTER_PORT: 29500
+RANK: 0
+WORLD_SIZE: 4
+LOCAL_RANK: 0
+MASTER_ADDR: 127.0.0.1
+MASTER_PORT: 29500
+RANK: 0
+WORLD_SIZE: 4
+LOCAL_RANK: 0
+MASTER_ADDR: 127.0.0.1
+MASTER_PORT: 29500
+RANK: 3
+WORLD_SIZE: 4
+LOCAL_RANK: 3
+MASTER_ADDR: 127.0.0.1
+MASTER_PORT: 29500
+RANK: 3
+WORLD_SIZE: 4
+LOCAL_RANK: 3
+MASTER_ADDR: 127.0.0.1
+MASTER_PORT: 29500
+RANK: 0
+WORLD_SIZE: 4
+LOCAL_RANK: 0
+MASTER_ADDR: 127.0.0.1
+MASTER_PORT: 29500
+RANK: 0
+WORLD_SIZE: 4
+LOCAL_RANK: 0
+MASTER_ADDR: 127.0.0.1
+MASTER_PORT: 29500
+RANK: 2
+WORLD_SIZE: 4
+LOCAL_RANK: 2
+MASTER_ADDR: 127.0.0.1
+MASTER_PORT: 29500
+RANK: 2
+WORLD_SIZE: 4
+LOCAL_RANK: 2
+MASTER_ADDR: 127.0.0.1
+MASTER_PORT: 29500
+RANK: 1
+WORLD_SIZE: 4
+LOCAL_RANK: 1
+MASTER_ADDR: 127.0.0.1
+MASTER_PORT: 29500
+RANK: 1
+WORLD_SIZE: 4
+LOCAL_RANK: 1
+MASTER_ADDR: 127.0.0.1
+MASTER_PORT: 29500
+[rank0]:[W711 14:37:59.941798950 ProcessGroupNCCL.cpp:1250] Warning: WARNING: process group has NOT been destroyed before we destruct ProcessGroupNCCL. On normal program exit, the application should call destroy_process_group to ensure that any pending NCCL operations have finished in this process. In rare cases this process can exit before this point and block the progress of another member of the process group. This constraint has always been present,  but this warning has only been added since PyTorch 2.4 (function operator())

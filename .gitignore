@@ -1,0 +1,8 @@
+outputs_first_stage/**/training_checkpoints/*.tar
+outputs_first_stage/**/training_checkpoints/*.pt
+outputs_first_stage/**/training_checkpoints/*.pth
+outputs_first_stage/**/training_checkpoints/*.ckpt
+outputs_first_stage/**/training_checkpoints/*.tar
+outputs_first_stage/**/training_checkpoints/*.pt
+outputs_first_stage/**/training_checkpoints/*.pth
+outputs_first_stage/**/training_checkpoints/*.ckpt

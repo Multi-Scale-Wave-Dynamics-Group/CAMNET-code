@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "camnet-extracted-sfno-tracer"
+version = "0.1.0"
+description = "Compact SFNO pipeline plus extracted CAMNET SFNO/tracer training and inference code."
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.0.0",
+    "numpy>=1.22.4",
+    "pyyaml",
+    "ruamel.yaml",
+    "importlib_metadata",
+    "h5py",
+    "matplotlib",
+    "numba>=0.50.0",
+    "nvidia_dali_cuda110>=1.16.0",
+    "nvidia-modulus>=0.5.0a0",
+    "torch-harmonics>=0.6.5",
+    "tensorly>=0.8.1",
+    "tensorly-torch>=0.4.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["sfno_pipeline*", "camnet*"]
+
+[project.entry-points."camnet.models"]
+AFNOv1 = "camnet.models.networks.afnonet:AdaptiveFourierNeuralOperatorNet"
+AFNO = "camnet.models.networks.afnonet_v2:AdaptiveFourierNeuralOperatorNet"
+FNO = "camnet.models.networks.sfnonet:FourierNeuralOperatorNet"
+SFNO = "camnet.models.networks.sfnonet:SphericalFourierNeuralOperatorNet"
+DebugNet = "camnet.models.networks.debug:DebugNet"
+ViT = "camnet.models.networks.vit:VisionTransformer"
+TracerSFNO = "camnet.models.networks.tracer_sfno:CAMNetWithTracer"

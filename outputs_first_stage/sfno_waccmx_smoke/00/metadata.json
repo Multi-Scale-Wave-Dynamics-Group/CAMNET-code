@@ -1,0 +1,5 @@
+{
+  "entrypoint": {
+    "name": "camnet.models.model_package:load_time_loop"
+  }
+}

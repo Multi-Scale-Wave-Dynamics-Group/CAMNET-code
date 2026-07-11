@@ -1,0 +1,62 @@
+base:
+  dataset:
+    dataset_name: physical
+    base_dir: /glade/derecho/scratch/jiahuih/Data_Process/processed_data
+    metadata_json_path: ${base_dir}/${dataset_name}/data.json
+    train_data_path: ${base_dir}/${dataset_name}/train
+    valid_data_path: ${base_dir}/${dataset_name}/test
+    inference_data_path: ${base_dir}/${dataset_name}/out_of_sample
+    h5_path: fields
+    variables: [U, V, OMEGA, T]
+    level_indices: [0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, 95, 100, 105, 110, 115, 120, 125, 130, 135, 140]
+    dt: 1
+    n_history: 2
+    normalization:
+      global_means_path: ${base_dir}/${dataset_name}/stats/global_means.npy
+      global_stds_path: ${base_dir}/${dataset_name}/stats/global_stds.npy
+
+  model:
+    width: 128
+    depth: 6
+    modes_x: 32
+    modes_y: 32
+    dropout: 0.0
+    add_grid: true
+
+  training:
+    batch_size: 4
+    num_workers: 2
+    max_epochs: 3
+    learning_rate: 2.5e-4
+    weight_decay: 0.0
+    optimizer: adamw
+    scheduler: cosine
+    grad_clip_norm: 32.0
+    amp: false
+    n_train_samples_per_epoch: null
+
+  run:
+    output_dir: ./outputs_sfno
+    seed: 42
+    device: auto
+
+  plotting:
+    channels: [U_level_idx_30, V_level_idx_30, T_level_idx_30]
+    leads: [0, 3, 6]
+
+configs:
+  physical_sfno:
+    model:
+      width: 384
+      depth: 8
+      modes_x: 48
+      modes_y: 48
+
+  physical_sfno_small:
+    model:
+      width: 96
+      depth: 4
+      modes_x: 24
+      modes_y: 24
+    training:
+      batch_size: 2
